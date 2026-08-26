@@ -1,0 +1,35 @@
+commit a7177909c423759b9ab0b6323d023a9516e0b549
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Wed Aug 26 12:05:52 2026 +0700
+
+    fix: finalisasi sistem rute dan penyempurnaan fitur aplikasi
+
+commit 319f2b5effde9a125c1abe6b0b48417643545448
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Wed Aug 26 12:05:41 2026 +0700
+
+    feat: mendesain antarmuka UI/UX responsif dan integrasi AJAX
+
+commit f0dd657c14664345d64a7fa8ed164ea57cc85930
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Wed Aug 26 12:05:18 2026 +0700
+
+    feat: implementasi logika autentikasi, manajemen tiket, dan REST API
+
+commit 63757cb4bb68f2f95202ebfb4d8298d14cdf5398
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Wed Aug 26 12:05:11 2026 +0700
+
+    feat: pembuatan kerangka model untuk user, tiket, dan log
+
+commit fe2b87d2daf9f8433a11af38580b320f40c5f247
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Wed Aug 26 12:04:57 2026 +0700
+
+    chore: inisialisasi proyek dan konfigurasi environment database
+
+commit 2ccb629d3a35706b58dcd75916ef83aae06ef603
+Author: susahbikinnamanya <syawalhidayat9876@gmail.com>
+Date:   Tue Mar 18 07:38:01 2025 +0700
+
+    first commit
