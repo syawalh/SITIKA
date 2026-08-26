@@ -14,7 +14,7 @@ Aplikasi helpdesk berbasis web untuk pelaporan dan penanganan insiden IT, dibang
 **3. Cara Menjalankan & Akun Demo**
 * Buka terminal di direktori proyek dan jalankan `php spark serve` (lalu akses `http://localhost:8080`), atau Anda bisa mengaksesnya langsung melalui URL lokal XAMPP.
 * Akun Teknisi: teknisi@demo.local (Password: Magang123!)
-* Akun Pelapor: pelapor1@demo.local (Password: Magang123!)
+* Akun Pelapor: pelapor1@demo.local (Password: Magang123!) | pelapor2@demo.local (Password: Magang123!)
 
 **4. Keterbatasan yang Diketahui**
 * Aplikasi saat ini belum terintegrasi dengan layanan *gateway* untuk notifikasi email otomatis.
